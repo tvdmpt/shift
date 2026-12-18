@@ -1,0 +1,11 @@
+/* Только экран тренажёра: общие стили «Смены» остаются без изменений. */
+.espresso-screen .espresso-intro{background:linear-gradient(145deg,#34373e,#26282d);}
+.espresso-screen h3{line-height:1.35}.espresso-screen p{line-height:1.55}
+.espresso-targets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px}
+.espresso-target{padding:12px;border:1px solid #ffffff25;background:#181a1f80;border-radius:14px;min-width:0}
+.espresso-target>*{display:block}.espresso-target strong{font-size:clamp(18px,5vw,25px);margin:7px 0;font-variant-numeric:tabular-nums;color:#f5f6f8;text-shadow:0 0 15px #ffffff18}
+.espresso-input{display:flex;align-items:center;gap:12px}.espresso-input input{flex:1;min-width:0;font-size:25px;font-weight:650;font-variant-numeric:tabular-nums}.espresso-input span{color:#c1c4cb;min-width:27px}
+.espresso-measure label{font-weight:600;margin-top:16px}.espresso-measure label:first-child{margin-top:0}.espresso-measure button.primary{margin-top:20px}
+.espresso-error{margin:4px 0;font-size:13px}.espresso-error[hidden]{display:none}.espresso-input input[aria-invalid=true]{border-color:#e4a4a4}
+.espresso-result h3{margin-top:8px;font-size:23px}.espresso-result.espresso-ok{border-color:#85988a}.espresso-direction{display:inline-block;padding:10px 12px;border:1px solid #777c86;border-radius:12px;background:#1a1b20;font-weight:700;letter-spacing:.03em}
+.espresso-next{border-top:1px solid #ffffff25;padding-top:12px;margin-top:14px}.espresso-next p{margin:4px 0 0;font-weight:650}.espresso-grind{display:flex;align-items:center;justify-content:space-between;gap:6px;border:1px solid #ffffff25;border-radius:12px;background:#1a1c20;padding:13px 10px;font-size:13px;font-weight:650}.espresso-grind span:nth-child(2){color:#9ba0a9}

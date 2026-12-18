@@ -1,0 +1,1 @@
+import {randomBytes,pbkdf2Sync} from 'node:crypto';import {createInterface} from 'node:readline/promises';const rl=createInterface({input:process.stdin,output:process.stdout});const p=await rl.question('Пароль управляющего: ');rl.close();const salt=randomBytes(16).toString('hex');console.log(salt+':'+pbkdf2Sync(p.trim().toLowerCase(),salt,100000,32,'sha256').toString('hex'));
